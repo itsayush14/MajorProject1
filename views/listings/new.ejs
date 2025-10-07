@@ -1,0 +1,48 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+    <div class="row">
+        <div class="col-8 offset-2 mt-3">
+    <h3>Create a new listing :</h3>
+    <form action="/listings" method="post" novalidate class="needs-validation" enctype="multipart/form-data"> 
+     <div class="mb-3"> 
+         <label for="Title" class="form-label">Title</label>
+        <input type="text" placeholder="enter title" name="listing[title]" class="form-control" required>
+        <div class="valid-feedback"> Look's good</div>
+      
+        </div>
+       
+      <div class="mb-3">
+         <label for="description" class="form-label">Description</label>
+        <textarea name="listing[description]" placeholder=" enter description" class="form-control"  required></textarea>
+        <div class="invalid-feedback"> Provide a short description</div>
+      </div>
+      
+        <div class="mb-3">
+         <label for="image" class="form-label">Upload Listing Image </label>
+        <input type="file" name="listing[image]" class="form-control"  required >
+      </div>
+
+
+      <div class="row">
+       <div class="mb-3 col-md-4">
+         <label for="price" class="form-label">Price</label>
+         <input type="number" placeholder=" enter price" name="listing[price]" class="form-control"  required>
+          <div class="invalid-feedback"> Provide a valid price</div> 
+        </div>
+       <div class="mb-3 col-md-8">   
+         <label for="country" class="form-label">country</label>
+         <input type="text" placeholder="enter country" name="listing[country]" class="form-control"  required> 
+          <div class="invalid-feedback"> Provide a valid country</div>
+         </div>
+         </div>
+        <div class="mb-3">
+             <label for="location" class="form-label">Location</label>
+            <input type="text" placeholder="enter location" name="listing[location]" class="form-control"  required> 
+             <div class="invalid-feedback"> Provide a valid location</div>
+        </div>
+
+        <button class="btn btn-dark add-btn mt-3 mb-5">Add</button>
+    </form>
+     </body>
+     </div>
+     </div>
